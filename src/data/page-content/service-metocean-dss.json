@@ -4,11 +4,11 @@
   "route": "/service/metocean-dss",
   "navigation_key": "service",
   "seo": {
-    "title": "MetOcean DSS | Bhumi Warih"
+    "title": "Metocean DSS | Bhumi Warih"
   },
   "hero": {
     "eyebrow": "/Service",
-    "title": "MetOcean DSS",
+    "title": "Metocean DSS",
     "meta": "Registered on CIVD System: SPDA Number 73970/EMP/2024",
     "assets": {
       "shape": "/figma/service-dss-hero-wave.svg",
@@ -60,7 +60,7 @@
       "items": [
         {
           "slug": "metocean-design-criteria",
-          "title": "MetOcean Design Criteria",
+          "title": "Metocean Design Criteria",
           "description": "Extreme Value Analysis. Numerical Simulation. Ocean, Climate and Weather Analysis",
           "icon": "/figma/icon-earth.svg",
           "image": "/figma/service-metocean-card.png",
@@ -68,7 +68,7 @@
         },
         {
           "slug": "metocean-dss",
-          "title": "MetOcean DSS",
+          "title": "Metocean DSS",
           "description": "Marine Sea State Prediction. Weather Forecast. Tow Route Forecast. Weather Window.",
           "icon": "/figma/icon-droplet.svg",
           "image": "/figma/service-dss-card.png",

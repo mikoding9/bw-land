@@ -42,7 +42,7 @@
       "items": [
         {
           "slug": "metocean-design-criteria",
-          "title": "MetOcean Design Criteria",
+          "title": "Metocean Design Criteria",
           "description": "Extreme Value Analysis. Numerical Simulation. Ocean, Climate and Weather Analysis",
           "icon": "/figma/icon-earth.svg",
           "image": "/figma/service-metocean-card.png",
@@ -50,7 +50,7 @@
         },
         {
           "slug": "metocean-dss",
-          "title": "MetOcean DSS",
+          "title": "Metocean DSS",
           "description": "Marine Sea State Prediction. Weather Forecast. Tow Route Forecast. Weather Window.",
           "icon": "/figma/icon-droplet.svg",
           "image": "/figma/service-dss-card.png",

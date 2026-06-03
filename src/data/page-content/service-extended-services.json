@@ -25,22 +25,22 @@
       "items": [
         {
           "title": "Sedimentation",
-          "description": "Sedimentation analysis is crucial for MetOcean's services, helping to predict sediment transport and deposition patterns. This aids in coastal management and infrastructure planning, ensuring environmental sustainability and operational efficiency.",
+          "description": "Sedimentation analysis is crucial for Metocean's services, helping to predict sediment transport and deposition patterns. This aids in coastal management and infrastructure planning, ensuring environmental sustainability and operational efficiency.",
           "icon": "/figma/service-extended-icon-sedimentation.png"
         },
         {
           "title": "Marine Water Quality",
-          "description": "Marine Water Quality assessments by MetOcean leverage advanced modeling techniques, including WRF and WaveWatch III, to predict conditions like winds and currents, ensuring safe and efficient maritime operations.",
+          "description": "Marine Water Quality assessments by Metocean leverage advanced modeling techniques, including WRF and WaveWatch III, to predict conditions like winds and currents, ensuring safe and efficient maritime operations.",
           "icon": "/figma/service-extended-icon-water-quality.png"
         },
         {
           "title": "Ocean Remote Sensing",
-          "description": "Ocean Remote Sensing at MetOcean provides precise analysis of historical climate data, focusing on marine locations. We detail winds, waves, currents, and tidal patterns to enhance maritime operations and environmental monitoring.",
+          "description": "Ocean Remote Sensing at Metocean provides precise analysis of historical climate data, focusing on marine locations. We detail winds, waves, currents, and tidal patterns to enhance maritime operations and environmental monitoring.",
           "icon": "/figma/service-extended-icon-remote-sensing.png"
         },
         {
           "title": "Environmental Baseline Study",
-          "description": "The Environmental Baseline Study by MetOcean assesses operational windows and downtime probabilities, ensuring optimal performance and minimal disruption in marine environments.",
+          "description": "The Environmental Baseline Study by Metocean assesses operational windows and downtime probabilities, ensuring optimal performance and minimal disruption in marine environments.",
           "icon": "/figma/service-extended-icon-baseline-study.png"
         }
       ]
@@ -55,7 +55,7 @@
       "items": [
         {
           "slug": "metocean-design-criteria",
-          "title": "MetOcean Design Criteria",
+          "title": "Metocean Design Criteria",
           "description": "Extreme Value Analysis. Numerical Simulation. Ocean, Climate and Weather Analysis",
           "icon": "/figma/icon-earth.svg",
           "image": "/figma/service-metocean-card.png",
@@ -63,7 +63,7 @@
         },
         {
           "slug": "metocean-dss",
-          "title": "MetOcean DSS",
+          "title": "Metocean DSS",
           "description": "Marine Sea State Prediction. Weather Forecast. Tow Route Forecast. Weather Window.",
           "icon": "/figma/icon-droplet.svg",
           "image": "/figma/service-dss-card.png",

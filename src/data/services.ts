@@ -20,7 +20,7 @@ const serviceWaveImage = '/figma/service-extended-card.png';
 export const services: ServiceItem[] = [
 	{
 		slug: 'metocean-design-criteria',
-		title: 'MetOcean Design Criteria',
+		title: 'Metocean Design Criteria',
 		description: 'Extreme Value Analysis. Numerical Simulation. Ocean, Climate and Weather Analysis',
 		icon: iconEarth,
 		image: serviceOrbitImage,
@@ -28,7 +28,7 @@ export const services: ServiceItem[] = [
 	},
 	{
 		slug: 'metocean-dss',
-		title: 'MetOcean DSS',
+		title: 'Metocean DSS',
 		description: 'Marine Sea State Prediction. Weather Forecast. Tow Route Forecast. Weather Window.',
 		icon: iconDroplet,
 		image: serviceMapImage,

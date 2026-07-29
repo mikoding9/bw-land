@@ -8,21 +8,9 @@ import {
 	getInsightSeedBySlug,
 	getInsightSeedRecords,
 	resolveInsightImageUrl,
-	type InsightRecord,
 } from '../../data/insights';
 import { organizationName, toAbsoluteUrl, toMetaDescription } from '../../data/site';
 import Layout from '../../layouts/Layout.astro';
-
-export async function getStaticPaths() {
-	const records = await fetchDirectusInsights().catch((error) => {
-		console.error('Failed to load insight slugs from Directus:', error);
-		return getInsightSeedRecords();
-	});
-
-	return records.map((post) => ({
-		params: { slug: post.slug },
-	}));
-}
 
 const { slug } = Astro.params;
 const post =

@@ -8,14 +8,15 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "deploy:s3": "aws s3 sync ./dist s3://bw-land --delete --region ap-southeast-1 --profile braga",
-    "deploy:invalidate": "aws cloudfront create-invalidation --distribution-id E3IG4E9B14OUX6 --paths '/*' --profile braga",
-    "deploy": "pnpm build && pnpm deploy:s3 && pnpm deploy:invalidate",
+    "start": "node ./dist/server/entry.mjs",
+    "deploy:eb": "eb deploy",
+    "deploy": "pnpm deploy:eb",
     "preview": "astro preview",
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^6.1.5",
+    "@astrojs/node": "^11.0.2",
+    "astro": "^7.1.4",
     "marked": "^18.0.3",
     "sharp": "^0.34.5"
   },

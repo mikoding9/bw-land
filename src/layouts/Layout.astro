@@ -1,4 +1,7 @@
 ---
+import { Image } from 'astro:assets';
+import msecbLogo from '../assets/msecb.png';
+import wqaLogo from '../assets/wqa.png';
 import { directusMessagesApiUrl, directusStaticToken } from '../data/directus';
 import {
 	defaultOgImage,
@@ -284,7 +287,7 @@ const navItems = [
 			<img class="layout-contact__shape" src={footerWavePattern} alt="" />
 			<div class="layout-contact__inner">
 				<div class="layout-contact__copy">
-					<p class="layout-contact__eyebrow">/Contact Us</p>
+					<p class="layout-contact__eyebrow">Contact Us</p>
 					<h2>Planning an Offshore Project? Let&apos;s Talk About Your Metocean Needs.</h2>
 					<address>
 						2nd Floor, Jl. L.L.R.E Martadinata No. 166  
@@ -293,6 +296,14 @@ const navItems = [
 						<br />
 						40113
 					</address>
+					<div class="layout-contact__badges">
+						<Image src={msecbLogo} alt="MSECB" height={128} />
+						<Image src={wqaLogo} alt="WQA" height={128} />
+					</div>
+					<p class="layout-contact__certs">
+						Certified ISO 9001:2015 (CERT-002147)<br />
+						Certified ISO 19901-1:2026 (QS 6228)
+					</p>
 				</div>
 
 				<form
@@ -347,6 +358,11 @@ const navItems = [
 
 		<div class="site-toast-stack" aria-live="polite" aria-atomic="true" data-toast-stack></div>
 
+		<script is:inline>
+			// shortcut: deters casual users only, not real protection
+			document.addEventListener('contextmenu', (e) => e.preventDefault());
+			document.addEventListener('dragstart', (e) => e.preventDefault());
+		</script>
 		<script is:inline>
 			const topbar = document.querySelector('.site-topbar');
 			const heroTrigger = document.querySelector('[data-nav-hero]');
@@ -838,11 +854,30 @@ const navItems = [
 
 	.layout-contact address {
 		margin-top: 10rem;
-		max-width: 20.625rem;
+		white-space: nowrap;
 		color: white;
 		font-style: normal;
 		font-size: 1.25rem;
 		line-height: 1.35;
+	}
+
+	.layout-contact__badges {
+		display: flex;
+		align-items: center;
+		gap: 1.5rem;
+		margin-top: 1.5rem;
+	}
+
+	.layout-contact__certs {
+		margin: 1rem 0 0;
+		color: white;
+		font-size: 1rem;
+		line-height: 1.5;
+	}
+
+	.layout-contact__badges img {
+		height: 8rem;
+		width: auto;
 	}
 
 	.layout-contact__form {

@@ -7,9 +7,9 @@
     "title": "Industry Solutions | Bhumi Warih"
   },
   "hero": {
-    "eyebrow": "/Industry",
+    "eyebrow": "Industry",
     "title": "Industry Solutions",
-    "meta": "Registered on CIVD System: SPDA Number 73970/EMP/2024",
+    "meta": "",
     "assets": {
       "shape": "/figma/industry-hero-wave.svg",
       "footer_shape": "/figma/contact-shape.svg"

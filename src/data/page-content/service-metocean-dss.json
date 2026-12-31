@@ -7,9 +7,9 @@
     "title": "Metocean DSS | Bhumi Warih"
   },
   "hero": {
-    "eyebrow": "/Service",
+    "eyebrow": "Service",
     "title": "Metocean DSS",
-    "meta": "Registered on CIVD System: SPDA Number 73970/EMP/2024",
+    "meta": "",
     "assets": {
       "shape": "/figma/service-dss-hero-wave.svg",
       "footer_shape": "/figma/service-dss-contact-shape.svg"

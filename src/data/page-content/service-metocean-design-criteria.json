@@ -7,9 +7,9 @@
     "title": "Metocean Design Criteria | Bhumi Warih"
   },
   "hero": {
-    "eyebrow": "/Service",
+    "eyebrow": "Service",
     "title": "Metocean Design Criteria",
-    "meta": "Registered on CIVD System: SPDA Number 73970/EMP/2024",
+    "meta": "",
     "assets": {
       "shape": "/figma/service-metocean-hero-wave.svg",
       "footer_shape": "/figma/service-metocean-contact-shape.svg"

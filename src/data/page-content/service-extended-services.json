@@ -7,9 +7,9 @@
     "title": "Extended Services | Bhumi Warih"
   },
   "hero": {
-    "eyebrow": "/Service",
+    "eyebrow": "Service",
     "title": "Extended Services",
-    "meta": "Registered on CIVD System: SPDA Number 73970/EMP/2024",
+    "meta": "",
     "assets": {
       "shape": "/figma/service-extended-hero-wave.svg",
       "footer_shape": "/figma/service-extended-contact-shape.svg"
